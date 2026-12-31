@@ -1,0 +1,11 @@
+<label hidden data-satz-picker>Color scheme
+<select data-testid="theme-picker-select">
+<option value="system">System</option>
+<option value="light">Light</option>
+<option value="dark">Dark</option>
+</select>
+</label>
+{% set asset_url = satz_asset(id='theme:components/theme-picker.js', once=true) %}
+{% if asset_url %}
+<script defer src="{{ asset_url }}"></script>
+{% endif %}
